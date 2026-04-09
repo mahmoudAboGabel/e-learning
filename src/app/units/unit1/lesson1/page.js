@@ -1,4 +1,4 @@
-export default function LessonPage() {
+export default function Lesson1() {
   return (
     <div className="max-w-4xl mx-auto py-12 px-6">
       <div className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">

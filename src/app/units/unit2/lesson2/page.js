@@ -1,4 +1,4 @@
-export default function UnitOne() {
+export default function Lesson2() {
   const lessons = [
     { id: 1, name: 'Lesson 1: Introduction' },
     { id: 2, name: 'Lesson 2: Advanced Concepts' },
